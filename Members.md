@@ -3,7 +3,6 @@ Get socket
 ```ts
 const socket = wsocket.socket
 ```
-
 Example
 ```ts
 const state = wsocket.socket.readyState
