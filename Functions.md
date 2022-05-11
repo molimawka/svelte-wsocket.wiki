@@ -7,7 +7,7 @@ const eventName = wsocket.on(eventName: string)
 # emit
 Local emit event by event name
 ```ts
-wsocket.emit(eventName: string, ...args: unknown[])
+wsocket.emit(eventName: string, arg: unknown)
 ```
 
 # getState
