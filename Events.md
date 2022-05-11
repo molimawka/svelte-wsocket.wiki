@@ -11,7 +11,7 @@ wsocket.on("open")
 ```
 
 # close
-Trigger after websocket connection is close
+Trigger after websocket connection is close. Return `{code: number, reason?: string}`
 ```ts
 wsocket.on("close")
 ```
